@@ -1,6 +1,6 @@
 Welcome to the HanoiBox Web project wiki!
 
-Here are some useful things to watch/ read. Especially if you are going to contribute to the project.
+Here are some useful things to watch/ read /reference. Especially if you are going to contribute to the project.
 
 Source Control
 
