@@ -5,3 +5,4 @@ Create the following directory: C:\Code\HanoiBox.
 - Run `jspm install`
 - Run back-end tests `npm run test` 
 - Run front-end tests `npm run testfe` 
+- Run `npm start`
