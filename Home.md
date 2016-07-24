@@ -8,8 +8,6 @@ Welcome to the HanoiBox Web project wiki!
 
 Here are some useful things to watch/ read /reference. Especially if you are going to contribute to the project.
 
-Source Control
-
 http://nvie.com/posts/a-successful-git-branching-model/
 Express and NodeJS
 
