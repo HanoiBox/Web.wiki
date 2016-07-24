@@ -3,4 +3,4 @@ Create the following directory: C:\Code\HanoiBox.
 - Go to the directory using `cd \Web\`
 - Run `npm install`
 - Run `jspm install`
--
+- Install the _karma cli_ globally to run front-end unit tests: `npm install karma-cli -g`
